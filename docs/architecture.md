@@ -1,5 +1,5 @@
 # Architecture
 
-Public, high-level architecture documentation for Project Flux will be maintained here. Proprietary implementation details and internal designs should remain in the private development repository.
+This document is reserved for a public, high-level overview of Project Flux's architecture. It should describe system boundaries and major components without exposing source code, algorithms, proprietary implementation details, or internal development files.
 
-> Status: To be documented.
+> Status: High-level architecture details are not yet published.

@@ -1,5 +1,5 @@
 # Prototype progress
 
-A public summary of prototype progress will be maintained here. Do not include source code, internal development notes, or proprietary implementation details.
+A functional frame-generation prototype has been developed and tested. It serves as an early beta foundation for the full product. Project Flux remains under active development, and this prototype is an early step toward the broader roadmap rather than a finished product.
 
-> Status: To be documented.
+Future public updates can summarize validated progress, measured improvements, compatibility, and known limitations. Keep source code, internal development notes, and proprietary implementation details in the private development repository.
